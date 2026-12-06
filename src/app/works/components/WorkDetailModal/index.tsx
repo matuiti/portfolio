@@ -335,6 +335,25 @@ export const WorkDetailModal = ({
                 </div>
               </section>
               <dl className={styles.metaTable}>
+                {work.client && (
+                  <div className={styles.metaRow}>
+                    <dt className={styles.metaLabel}>依頼主：</dt>
+                    <dd className={styles.metaValue}>
+                      {work.clientUrl ? (
+                        <a
+                          href={work.clientUrl}
+                          target='_blank'
+                          rel='noopener noreferrer'
+                          className='underline'
+                        >
+                          {work.client}
+                        </a>
+                      ) : (
+                        work.client
+                      )}
+                    </dd>
+                  </div>
+                )}
                 <div className={styles.metaRow}>
                   <dt className={styles.metaLabel}>担当範囲：</dt>
                   <dd className={styles.metaValue}>{work.role}</dd>
