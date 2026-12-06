@@ -19,11 +19,8 @@ type SkillCardProps = {
   item: SkillItem;
 };
 
-export const SkillCard = ({ item }: SkillCardProps) => {
-  const [isExpanded, setIsExpanded] = useState(false);
-  const [hasOverflow, setHasOverflow] = useState(false);
-  const descriptionRef = useRef<HTMLParagraphElement>(null);
-
+/** ラベル1つ分。ホバー・タップで意味をツールチップで表示する */
+const LabelTag = ({ label }: { label: LabelType }) => {
   const [isActive, setIsActive] = useState(false);
   const isMounted = useIsMounted();
 
@@ -34,6 +31,40 @@ export const SkillCard = ({ item }: SkillCardProps) => {
     whileElementsMounted: autoUpdate,
     middleware: [offset(8), flip(), shift({ padding: 8 })],
   });
+
+  return (
+    <>
+      <span
+        ref={(node) => refs.setReference(node)}
+        onMouseEnter={() => setIsActive(true)}
+        onMouseLeave={() => setIsActive(false)}
+        onClick={() => setIsActive(!isActive)}
+        className={`${styles.tag} select-none`}
+      >
+        {label}
+      </span>
+
+      {isActive &&
+        isMounted &&
+        createPortal(
+          <span
+            ref={(node) => refs.setFloating(node)}
+            style={floatingStyles}
+            className='fixed px-2 py-1 bg-gray-800 text-white text-xs rounded shadow-md whitespace-nowrap z-50 font-normal normal-case tracking-normal pointer-events-none'
+          >
+            {LABEL_DESCRIPTION[label]}
+            <span className='absolute top-full left-1/2 -translate-x-1/2 -mt-1 border-4 border-transparent border-t-gray-800' />
+          </span>,
+          document.body,
+        )}
+    </>
+  );
+};
+
+export const SkillCard = ({ item }: SkillCardProps) => {
+  const [isExpanded, setIsExpanded] = useState(false);
+  const [hasOverflow, setHasOverflow] = useState(false);
+  const descriptionRef = useRef<HTMLParagraphElement>(null);
 
   useEffect(() => {
     const checkOverflow = () => {
@@ -56,54 +87,23 @@ export const SkillCard = ({ item }: SkillCardProps) => {
   const projectLink = item.links?.find((l) => l.type === 'project');
   const githubLink = item.links?.find((l) => l.type === 'github');
 
-  const getTooltipText = (label: LabelType): string | null => {
-    switch (label) {
-      case '基礎レベル':
-        return `${LABEL_DESCRIPTION.基礎レベル}`;
-      case '実務レベル':
-        return `${LABEL_DESCRIPTION.実務レベル}`;
-      case '精通レベル':
-        return `${LABEL_DESCRIPTION.精通レベル}`;
-      default:
-        return null;
-    }
-  };
-
-  const tooltipText = getTooltipText(item.label);
-
   return (
     <article className={styles.card}>
       <div className={styles.header}>
         <h3 className={styles.name}>{item.name}</h3>
-
-        <span
-          ref={(node) => refs.setReference(node)}
-          onMouseEnter={() => setIsActive(true)}
-          onMouseLeave={() => setIsActive(false)}
-          onClick={() => setIsActive(!isActive)}
-          className={`${styles.tag} select-none`}
-        >
-          {item.label}
-        </span>
-
-        {isActive &&
-          tooltipText &&
-          isMounted &&
-          createPortal(
-            <span
-              ref={(node) => refs.setFloating(node)}
-              style={floatingStyles}
-              className='fixed px-2 py-1 bg-gray-800 text-white text-xs rounded shadow-md whitespace-nowrap z-50 font-normal normal-case tracking-normal pointer-events-none'
-            >
-              {tooltipText}
-              <span className='absolute top-full left-1/2 -translate-x-1/2 -mt-1 border-4 border-transparent border-t-gray-800' />
-            </span>,
-            document.body,
-          )}
+        {item.labels.length > 0 && (
+          <div className={styles.tags}>
+            {item.labels.map((label) => (
+              <LabelTag key={label} label={label} />
+            ))}
+          </div>
+        )}
       </div>
 
       <div className={styles.content}>
-        {/* インラインスタイル(style={{}})はすべて削除 */}
+        {item.evidence && (
+          <p className={styles.evidence}>根拠：{item.evidence}</p>
+        )}
         <p
           ref={descriptionRef}
           className={`${styles.description} ${isExpanded ? styles.isExpanded : ''}`}
