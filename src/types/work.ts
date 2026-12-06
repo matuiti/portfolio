@@ -38,6 +38,9 @@ export type Work = {
   images?: string[];
   summary: string; // カード用の短い説明
 
+  client?: string; // 依頼主（名前を出してよい案件だけ）
+  clientUrl?: string; // 依頼主の活動ページ
+
   role: string; // 担当役割
   duration: string; // 制作期間
   disclosureLevel: DisclosureLevel; // 公開レベル

@@ -13,6 +13,61 @@ export const WORK_CATEGORIES: { label: string; id: WorkCategory }[] = [
  */
 export const ALL_WORKS: Work[] | [] = [
   {
+    id: 'business-app',
+    title: '作家の業務を支える小規模なシステムの開発・運用（Next.js）',
+    category: ['app'],
+    tags: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'TailwindCSS',
+      'shadcn/ui',
+      'Auth.js',
+      'Google Sheets API',
+      'Google Drive API',
+      'Google Apps Script',
+      'Vitest',
+      'Playwright',
+      'Netlify',
+      'vercel',
+      'Git/GitHub',
+      '生成AI',
+      'レスポンシブデザイン',
+      '実務',
+      '直請け',
+      'フルリモート',
+    ],
+    thumbnail: '/assets/images/works/business-app/business-app.png',
+    summary:
+      '個人で活動する作家の方の業務を支えるシステムを、提案から開発・運用まで1名で担当しています（2026年8月〜）。',
+    url: 'https://handmade-dashboard-showcase.vercel.app/',
+    client: 'イラストレーター・作家の「絵描きのスリッパ」さん',
+    clientUrl: 'https://lit.link/suripa',
+    background:
+      '※リンク先はデモ版で、データはすべて架空です。\n\n' +
+      '作品を、複数の委託先店舗やネットショップ、イベントで販売している作家の方の業務を支えるシステムです。自分からシステム化を提案し、了承をいただいて着手しました。提案、ヒアリング、要件定義、設計、実装、テスト、デプロイ、本番への切り替え、運用の設計、ドキュメントの整備までを1名で担当しています。\n\n' +
+      'アプリは、ダッシュボードと在庫チェックの2つです。2026年8月に開発を始め、11月24日に本番に切り替えました。今も運用と保守を続けています。',
+    features: [
+      'ダッシュボード（7画面とログイン）と、在庫チェック（ホーム・お店ページ・記録画面）の2つのアプリ。',
+      'Googleアカウントでのログイン。許可した利用者だけが使え、管理者とメンバーで権限を分けています（Auth.js）。',
+      'データはGoogleスプレッドシートに置き、写真はGoogleドライブに保存。権限の範囲は、必要な分に絞りました。',
+      'Route HandlersでAPIを32本用意し、サーバー側で入力を検証。',
+      '週1回の自動バックアップ（Google Apps Script、8回分を保持）。',
+      'PC・タブレット・スマートフォンでの利用を前提にしたレスポンシブ対応。',
+    ],
+    points: [
+      'プロトタイプを使って、聞き取りと見直しを短い間隔でくり返しました。',
+      '判断の理由を設計の記録（ADR）に95件残し、変更はすべてブランチとPRで反映しています（マージ済みのPRは163件、2026年11月30日時点）。',
+      '業務のルールを純粋関数にまとめ、Vitestで単体テストを書いています（17ファイル）。',
+      '本番への切り替えは、149項目のチェックリストを用意し、アプリを止めず、URLもデータも変えずに1日で終えました（2026年11月24日）。',
+      'ホスティングの移行（VercelからNetlify）は、手順書（10段階・157項目）を作り、旧環境と並行して動かし、すぐに戻れる形で、3日間の作業で移しました。',
+      '開発では主にClaude Codeを使い、設計の判断と品質の確認は自分で行っています。',
+    ],
+    role: '提案 / 要件定義 / 設計 / 実装 / テスト / 運用（1名）',
+    duration: '2026年8月〜（運用・保守中）',
+    disclosureLevel: 'Full',
+  },
+  {
     id: 'portfolio-site',
     title: 'ポートフォリオサイト（デザイナーとの共同制作・無報酬）',
     category: ['web'],

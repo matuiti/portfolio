@@ -12,7 +12,7 @@ import styles from './WorksSection.module.css';
 
 export const WorksSection = () => {
   const router = useRouter();
-  const [activeCategory, setActiveCategory] = useState<WorkCategory>('web');
+  const [activeCategory, setActiveCategory] = useState<WorkCategory>('all');
   const [selectedWork, setSelectedWork] = useState<Work | null>(null);
 
   // モーダル内のボタンから呼び出される遷移ロジック
