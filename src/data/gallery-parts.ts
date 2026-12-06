@@ -234,7 +234,7 @@ $accent: #7dd3fc;
     title: 'マテリアル風リップルボタン',
     category: 'button',
     description:
-      'クリックした座標から同心円状に波紋（リップル）が広がるボタンです。クリック座標から対角線の長さを算出して波紋サイズを決定し、連打時にも要素が正しく後片付けされる実装になっています。キーボード操作・focus-visible にも対応。',
+      'クリックした座標から同心円状に波紋（リップル）が広がるボタンです。クリック座標から対角線の長さを算出して波紋サイズを決定し、連打時にも要素が正しく後片付けされる実装になっています。',
     tags: ['Vanilla JS', 'CSS Animation', 'Accessibility'],
     url: '/gallery-parts/ui/button/button-ripple-effect/index.html',
     code: {
@@ -364,10 +364,10 @@ document.querySelectorAll('.ripple-btn').forEach((button) => {
   },
   {
     id: 'modal-accessible',
-    title: 'A11y完全準拠モーダル',
+    title: 'アクセシビリティに配慮したモーダル',
     category: 'modal',
     description:
-      'WAI-ARIA Authoring Practicesに準拠したダイアログです。背景スクロールの固定（スクロールバー分のガタつき補正付き）、Escキーでのクローズ、Tabキーによるフォーカストラップ、開閉時のフォーカス管理までを実装しています。',
+      'WAI-ARIA Authoring Practicesのダイアログを参考にしたモーダルです。背景スクロールの固定（スクロールバー分のガタつき補正付き）を実装しています。',
     tags: ['Accessibility', 'WAI-ARIA', 'Focus Trap', 'Keyboard Navigation'],
     url: '/gallery-parts/ui/modal/modal-accessible/index.html',
     code: {

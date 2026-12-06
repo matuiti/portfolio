@@ -1,7 +1,7 @@
 import { PrivacyPolicyData } from '@/types/privacyPolicy';
 
 export const PRIVACY_POLICY_DATA: PrivacyPolicyData = {
-  lastUpdated: '2026.03.09', // 必要に応じて管理
+  lastUpdated: '2026.12.06', // 必要に応じて管理
   sections: [
     {
       id: 'purpose',
@@ -11,7 +11,6 @@ export const PRIVACY_POLICY_DATA: PrivacyPolicyData = {
         '当サイト（以下、「本サイト」）では、お問い合わせフォームを通じて、お名前、メールアドレス、件名、メッセージ内容等の個人情報を収集します。収集した個人情報は、以下の目的でのみ利用し、これらの目的以外で利用することはありません。',
       list: [
         'お問い合わせに対する回答や、必要な情報を電子メール等でご連絡するため',
-        '本サイトのサービス向上を目的とした統計データの分析（個人を特定できない形式）',
       ],
     },
     {

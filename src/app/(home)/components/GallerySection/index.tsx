@@ -11,7 +11,7 @@ import styles from './GallerySection.module.css';
 const MESSAGE = `ピュアなHTML・CSS（Sass）・JavaScriptで構築された、コンポーネントやUIパーツの実装サンプルです。
 独立したサンドボックス環境からiframe経由で出力しており、各カードから概要・コード・レスポンシブの表示を検証できます。
 
-※現在は表示確認用のダミーデータを掲載しています。正式版は近日公開予定です。`;
+※現在は表示確認用のダミーデータを掲載しています。`;
 
 const GALLERY_CARDS = UI_PARTS.filter((item) => SELECT_ITEMS_ID.includes(item.id));
 
