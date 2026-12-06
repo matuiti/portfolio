@@ -14,7 +14,12 @@ import {
   Launch,
   LibraryBooks,
 } from '@/components/ui/Icons';
-import { Work, WorkCategory } from '@/types/work';
+import {
+  DISCLOSURE_LABEL,
+  Work,
+  WorkCategory,
+  isPrivateWork,
+} from '@/types/work';
 import { CloseModal } from '@/components/ui/Icons/CloseModal';
 import { BaseTag } from '@/components/ui/BaseTag';
 import { SubButton } from '@/components/ui/Buttons/SubButton';
@@ -213,7 +218,7 @@ export const WorkDetailModal = ({
                 </div>
               )}
 
-              {work.disclosureLevel === 'NDA' ? (
+              {isPrivateWork(work.disclosureLevel) ? (
                 <p className={styles.message}>
                   ※非公開の実績です。可能な範囲で概要をご紹介します。
                 </p>
@@ -341,9 +346,7 @@ export const WorkDetailModal = ({
                 <div className={styles.metaRow}>
                   <dt className={styles.metaLabel}>公開範囲：</dt>
                   <dd className={styles.metaValue}>
-                    {work.disclosureLevel === 'NDA'
-                      ? '非公開（守秘義務）'
-                      : '一般公開'}
+                    {DISCLOSURE_LABEL[work.disclosureLevel]}
                   </dd>
                 </div>
               </dl>

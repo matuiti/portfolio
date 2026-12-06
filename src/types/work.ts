@@ -9,8 +9,24 @@ export type WorkCategory =
 
 // export type WorkCategory = WorkCategory | 'all';
 
-/** 公開レベル */
-export type DisclosureLevel = 'Full' | 'NDA';
+/**
+ * 公開レベル
+ * - Full: 一般公開
+ * - NDA: 非公開（書面の秘密保持契約がある）
+ * - Private: 非公開（クライアントのご意向。書面の契約はない）
+ */
+export type DisclosureLevel = 'Full' | 'NDA' | 'Private';
+
+/** 公開レベルが非公開かどうか */
+export const isPrivateWork = (level: DisclosureLevel): boolean =>
+  level === 'NDA' || level === 'Private';
+
+/** 公開範囲の表示名 */
+export const DISCLOSURE_LABEL: Record<DisclosureLevel, string> = {
+  Full: '一般公開',
+  NDA: '非公開（秘密保持契約）',
+  Private: '非公開（クライアントのご意向）',
+};
 
 /** 実績データ */
 export type Work = {
