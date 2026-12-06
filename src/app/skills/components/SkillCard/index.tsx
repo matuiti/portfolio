@@ -85,7 +85,7 @@ export const SkillCard = ({ item }: SkillCardProps) => {
   }, [item.description]);
 
   const projectLink = item.links?.find((l) => l.type === 'project');
-  const githubLink = item.links?.find((l) => l.type === 'github');
+  const githubLinks = item.links?.filter((l) => l.type === 'github') ?? [];
 
   return (
     <article className={styles.card}>
@@ -134,17 +134,18 @@ export const SkillCard = ({ item }: SkillCardProps) => {
               {`「${projectLink.name || item.name}」の事例を見る`}
             </SubButton>
           )}
-          {githubLink && (
+          {githubLinks.map((link) => (
             <SubButton
-              href={githubLink.url}
+              key={link.url}
+              href={link.url}
               target='_blank'
               leftIcon={GitHub}
               variant='gray'
               className={styles.subBtn}
             >
-              GitHub
+              {link.name ? `GitHub（${link.name}）` : 'GitHub'}
             </SubButton>
-          )}
+          ))}
         </div>
       </div>
     </article>

@@ -21,7 +21,7 @@ export default function Home() {
         <GallerySection />
         {/* 4. SERVICE：メディアカードレイアウト */}
         <ServiceSection />
-        {/* 5. SKILLS：ゲージ表示付きカードレイアウト */}
+        {/* 5. SKILLS：どこで、どこまで担当したかのラベル付きカード */}
         <SkillsSection />
         {/* 6. ABOUT：2カラム・プロフィール */}
         <AboutSection />

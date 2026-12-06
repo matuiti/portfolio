@@ -3,10 +3,7 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     console.log('modal-accessible initialized');
-    // アクセシブルモーダル：WAI-ARIA Authoring Practices に準拠したフォーカス管理を実装。
-    // - 開いた瞬間: 直前のフォーカス位置を保存し、モーダル内の先頭要素へフォーカス移動
-    // - 開いている間: Tab / Shift+Tab をモーダル内でループさせる（フォーカストラップ）
-    // - Esc / 背景クリック / close ボタン: いずれもモーダルを閉じ、元の位置へフォーカスを返す
+    // モーダル：WAI-ARIA Authoring Practices のダイアログを参考にした実装。
     (function () {
       const FOCUSABLE_SELECTOR =
         'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';

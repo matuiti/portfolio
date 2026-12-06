@@ -58,8 +58,13 @@ export const SKILL_GROUPS: SkillGroup[] = [
           { type: 'project', url: '/works?tags=TypeScript', name: 'TypeScript' },
           {
             type: 'github',
-            url: 'https://github.com/matuiti/portfolio',
-            name: 'portfolio',
+            url: 'https://github.com/matuiti/handmade-dashboard-showcase',
+            name: 'ダッシュボードのデモ版',
+          },
+          {
+            type: 'github',
+            url: 'https://github.com/matuiti/handmade-inventory-showcase',
+            name: '在庫チェックのデモ版',
           },
         ],
       },
@@ -96,8 +101,13 @@ export const SKILL_GROUPS: SkillGroup[] = [
           { type: 'project', url: '/works?tags=Next.js', name: 'Next.js' },
           {
             type: 'github',
-            url: 'https://github.com/matuiti/portfolio',
-            name: 'portfolio',
+            url: 'https://github.com/matuiti/handmade-dashboard-showcase',
+            name: 'ダッシュボードのデモ版',
+          },
+          {
+            type: 'github',
+            url: 'https://github.com/matuiti/handmade-inventory-showcase',
+            name: '在庫チェックのデモ版',
           },
         ],
       },
