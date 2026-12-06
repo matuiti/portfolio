@@ -17,8 +17,8 @@ export const ContactSection = () => {
               className='js-fuwa-fade'
             />
             <p className={`${styles.description} js-fuwa-fade`}>
-              状況に応じた最適な品質と、リモート環境での確実な進捗共有をお約束します。<br />
-              新規制作や長期保守のご依頼は、以下フォームまたはGmailよりお気軽にご相談ください。
+              リモートでのやりとりを前提に、進み具合をこまめにお伝えしながら進めます。<br />
+              新規の制作や、公開後の保守のご相談は、以下のフォームまたはGmailからお気軽にどうぞ。
             </p>
           </div>
           <div className={`${styles.formContainer} js-fuwa-fade`}>
