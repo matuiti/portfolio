@@ -1,6 +1,6 @@
 'use client';
 import { memo, useState } from 'react';
-import { Work, WorkCategory } from '@/types/work';
+import { Work, WorkCategory, isPrivateWork } from '@/types/work';
 import { BaseTag } from '@/components/ui/BaseTag';
 import { SafeImage } from '@/components/ui/SafeImage';
 import { scrollToTop } from '@/lib/utility/scrollToTop';
@@ -25,12 +25,13 @@ export const WorkCard = memo(
       const hasImages = !!(work.images && work.images.length > 0);
       if (hasThumbnail) return work.thumbnail;
       if (hasImages) return work.images![0];
-      if (work.disclosureLevel === 'NDA') return NDA_THUMBNAIL_PATH;
+      if (isPrivateWork(work.disclosureLevel)) return NDA_THUMBNAIL_PATH;
       return PLACEHOLDER_THUMBNAIL_PATH;
     })();
 
-    const hoveredText =
-      work.disclosureLevel === 'NDA' ? '非公開実績' : '詳しく見る';
+    const hoveredText = isPrivateWork(work.disclosureLevel)
+      ? '非公開実績'
+      : '詳しく見る';
 
     const currentPageName = useGetCurrentPageName();
 
