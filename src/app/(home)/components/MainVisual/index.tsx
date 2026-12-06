@@ -103,8 +103,6 @@ export const MainVisual = () => {
             </h1>
             <p className={`${mvItemClass} ${styles.subCopyText}`}>
               デザインデータからの実装、既存サイトの改修、Next.jsでの小規模な開発をお受けしています。
-              <br />
-              本番に反映する前に、検証用の環境で確認します。
             </p>
           </div>
           <div
