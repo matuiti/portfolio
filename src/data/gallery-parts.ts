@@ -8,7 +8,7 @@ export const UI_PARTS: GalleryUIPart[] = [
     category: 'card',
     description:
       'マウスのホバー位置に合わせてカードが立体的に傾く、視差（パララックス）エフェクトカードです。requestAnimationFrameによる滑らかな追従と、glare（光沢）表現、prefers-reduced-motionへの配慮まで含めた実装です。',
-    tags: ['CSS 3D', 'Pointer Events', 'requestAnimationFrame', 'Performance'],
+    tags: ['CSS 3D', 'Pointer Events', 'requestAnimationFrame'],
     url: '/gallery-parts/ui/card/card-3d-tilt/index.html',
     code: {
       html: `<div class="tilt-card-wrapper">
@@ -235,7 +235,7 @@ $accent: #7dd3fc;
     category: 'button',
     description:
       'クリックした座標から同心円状に波紋（リップル）が広がるボタンです。クリック座標から対角線の長さを算出して波紋サイズを決定し、連打時にも要素が正しく後片付けされる実装になっています。',
-    tags: ['Vanilla JS', 'CSS Animation', 'Accessibility'],
+    tags: ['Vanilla JS', 'CSS Animation'],
     url: '/gallery-parts/ui/button/button-ripple-effect/index.html',
     code: {
       html: `<button type="button" class="ripple-btn">
@@ -368,7 +368,7 @@ document.querySelectorAll('.ripple-btn').forEach((button) => {
     category: 'modal',
     description:
       'WAI-ARIA Authoring Practicesのダイアログを参考にしたモーダルです。背景スクロールの固定（スクロールバー分のガタつき補正付き）を実装しています。',
-    tags: ['Accessibility', 'WAI-ARIA', 'Focus Trap', 'Keyboard Navigation'],
+    tags: ['WAI-ARIA', 'Scroll Lock'],
     url: '/gallery-parts/ui/modal/modal-accessible/index.html',
     code: {
       html: `<button type="button" id="open-modal-btn" class="btn">モーダルを開く</button>
@@ -522,10 +522,7 @@ body.modal-open {
     transition: none;
   }
 }`,
-      js: `// アクセシブルモーダル：WAI-ARIA Authoring Practices に準拠したフォーカス管理を実装。
-// - 開いた瞬間: 直前のフォーカス位置を保存し、モーダル内の先頭要素へフォーカス移動
-// - 開いている間: Tab / Shift+Tab をモーダル内でループさせる（フォーカストラップ）
-// - Esc / 背景クリック / close ボタン: いずれもモーダルを閉じ、元の位置へフォーカスを返す
+      js: `// モーダル：WAI-ARIA Authoring Practices のダイアログを参考にした実装。
 (function () {
   const FOCUSABLE_SELECTOR =
     'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
