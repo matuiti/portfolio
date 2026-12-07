@@ -1,0 +1,214 @@
+/* ページの外枠は、プライバシーポリシーのページに合わせる */
+.pageBody {
+  width: 100%;
+  background: var(--color-light-gray);
+  padding-bottom: calc(150 / 16 * 1rem);
+  padding-inline: calc(15 / 16 * 1rem);
+
+  @media (width >= 33.75em /* mobile */) {
+    padding-inline: calc(20 / 16 * 1rem);
+  }
+  @media (width >= 52.5em /* tablet */) {
+    padding-inline: calc(30 / 16 * 1rem);
+  }
+  @media (width >= 71.25em /* small */) {
+    padding-inline: calc(40 / 16 * 1rem);
+  }
+}
+
+/* ページの見出し(h1)。記事のタイトルは長いので、折り返しても読めるようにする
+   (PageHeaderの書式より優先させるため、要素名を付けて詳細度を上げている) */
+h1.pageTitle {
+  line-height: 1.5;
+  text-align: center;
+  padding-inline: calc(15 / 16 * 1rem);
+
+  @media (width >= 52.5em /* tablet */) {
+    font-size: calc(22 / 16 * 1rem);
+  }
+}
+
+.article {
+  max-width: calc(900 / 16 * 1rem);
+  margin-inline: auto;
+  padding-top: calc(40 / 16 * 1rem);
+  padding-inline: calc(15 / 16 * 1rem);
+  padding-bottom: calc(40 / 16 * 1rem);
+  border-radius: calc(20 / 16 * 1rem);
+  background: var(--color-white);
+  color: var(--color-black);
+
+  @media (width >= 33.75em /* mobile */) {
+    padding-inline: calc(20 / 16 * 1rem);
+  }
+
+  @media (width >= 71.25em /* small */) {
+    padding-inline: calc(40 / 16 * 1rem);
+    padding-block: calc(60 / 16 * 1rem);
+  }
+}
+
+.date {
+  font-size: calc(12 / 16 * 1rem);
+  color: var(--color-dark-gray);
+  letter-spacing: 0.05em;
+}
+
+.dateSeparator {
+  margin-inline: calc(6 / 16 * 1rem);
+}
+
+.body {
+  margin-top: calc(20 / 16 * 1rem);
+
+  > * + * {
+    margin-top: calc(16 / 16 * 1rem);
+  }
+}
+
+/* 大見出し */
+.h2 {
+  font-size: calc(18 / 16 * 1rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+  padding-bottom: calc(10 / 16 * 1rem);
+  border-bottom: 1px solid var(--color-medium-gray);
+
+  .body > & {
+    margin-top: calc(48 / 16 * 1rem);
+  }
+
+  @media (width >= 52.5em /* tablet */) {
+    font-size: calc(20 / 16 * 1rem);
+  }
+}
+
+/* 小見出し。制作実績の詳細の見出しと同じ書式 */
+.h3 {
+  font-size: calc(16 / 16 * 1rem);
+  font-weight: 700;
+  line-height: 1.2;
+  background-color: var(--color-light-gray);
+  padding: calc(8 / 16 * 1rem);
+
+  .body > & {
+    margin-top: calc(28 / 16 * 1rem);
+  }
+}
+
+.text {
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+}
+
+.link {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  word-break: break-all;
+
+  @media (width >= 52.5em /* tablet */) {
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
+
+/* 箇条書き。制作実績の詳細の書式に合わせる */
+.list,
+.boxedList,
+.subList {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    position: relative;
+    padding-left: calc(13 / 16 * 1rem);
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.8em;
+      width: calc(5 / 16 * 1rem);
+      height: calc(5 / 16 * 1rem);
+      background-color: var(--color-black);
+      border-radius: 50%;
+    }
+  }
+
+  li + li {
+    margin-top: calc(8 / 16 * 1rem);
+  }
+}
+
+/* 灰色の囲み。プライバシーポリシーのページの箇条書きに合わせる */
+.boxedList {
+  padding: calc(20 / 16 * 1rem);
+  padding-left: calc(17 / 16 * 1rem);
+  background-color: var(--color-light-gray);
+  border-radius: calc(4 / 16 * 1rem);
+
+  li::before {
+    background-color: var(--color-dark-gray);
+  }
+}
+
+/* 入れ子の箇条書き */
+.subList {
+  margin-top: calc(6 / 16 * 1rem);
+
+  li::before {
+    width: calc(6 / 16 * 1rem);
+    height: 1px;
+    border-radius: 0;
+    background-color: var(--color-dark-gray);
+  }
+
+  li + li {
+    margin-top: calc(4 / 16 * 1rem);
+  }
+}
+
+/* 制作の概要の表 */
+.metaTable {
+  border-top: 1px solid var(--color-medium-gray);
+}
+
+.metaRow {
+  display: flex;
+  flex-direction: column;
+  gap: calc(4 / 16 * 1rem);
+  padding-block: calc(12 / 16 * 1rem);
+  border-bottom: 1px solid var(--color-medium-gray);
+
+  @media (width >= 52.5em /* tablet */) {
+    flex-direction: row;
+    gap: calc(20 / 16 * 1rem);
+  }
+}
+
+.metaLabel {
+  flex-shrink: 0;
+  font-weight: 700;
+  font-size: calc(14 / 16 * 1rem);
+  color: var(--color-dark-gray);
+
+  @media (width >= 52.5em /* tablet */) {
+    width: calc(140 / 16 * 1rem);
+  }
+}
+
+.metaValue {
+  flex: 1;
+  line-height: 1.7;
+  letter-spacing: 0.05em;
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: start;
+  margin-top: calc(60 / 16 * 1rem);
+}
