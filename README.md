@@ -3,7 +3,7 @@
 本サイトは、制作実績・UIパーツのギャラリー・スキルを掲載しているポートフォリオサイトです。デザインはデザイナーが担当し、企画・設計・フロントエンドの実装を担当した、無報酬の共同制作です。
 
 - 公開サイト：https://www.matuba-code.com/
-- デザイン：みさ（https://lit.link/misa123illustdesign）
+- デザイン：misa（https://lit.link/misa123illustdesign）
 
 ---
 
