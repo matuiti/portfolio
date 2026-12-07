@@ -174,12 +174,13 @@ export const WorkDetailModal = ({
                       サイトを見る
                     </SubButton>
                   )}
-                  {/* サイトリンク */}
+                  {/* 記事リンク（サイト内の記事は同じタブで開く） */}
                   {work.articleUrl && (
                     <SubButton
                       href={work.articleUrl}
-                      target='_blank'
-                      rel='noopener noreferrer'
+                      {...(work.articleUrl.startsWith('/')
+                        ? {}
+                        : { target: '_blank', rel: 'noopener noreferrer' })}
                       leftIcon={LibraryBooks}
                     >
                       記事を読む

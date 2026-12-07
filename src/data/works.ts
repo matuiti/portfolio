@@ -41,6 +41,7 @@ export const ALL_WORKS: Work[] | [] = [
     summary:
       '個人で活動する作家の方の業務を支えるシステムを、提案から開発・運用まで1名で担当しています（2026年8月〜）。',
     url: 'https://handmade-dashboard-showcase.vercel.app/',
+    articleUrl: '/articles/handmade-business-system',
     github: 'https://github.com/matuiti/handmade-dashboard-showcase',
     client: 'イラストレーター・作家の「絵描きのスリッパ」さん',
     clientUrl: 'https://lit.link/suripa',
@@ -331,7 +332,7 @@ export const ALL_WORKS: Work[] | [] = [
     summary:
       'デザイナーとの共同制作（無報酬）で、静的サイトからWordPressのオリジナルテーマまでを作りました。2022年10月の公開から、運用を続けています。',
     url: 'https://animo-web-create.com/',
-    articleUrl: 'https://animo-web-create.com/works/portfoliosite-corder/',
+    articleUrl: '/articles/wp-original-theme',
     background:
       'デザイナーと2名で運営しているサイト（animo）のテーマです。報酬の発生しない共同制作で、デザイナーがXDで作ったカンプをもとに、HTML/CSS/JavaScriptでの実装と、WordPressのテーマ化を担当しました。\n\n' +
       '4ページの静的サイトから始め、2022年4〜7月にWordPressのテーマにして、7ページの構成にしました。2022年10月に公開し、約4年にわたって、更新やWordPress・プラグインのアップデートを続けています。',
@@ -431,6 +432,7 @@ export const ALL_WORKS: Work[] | [] = [
     summary:
       '架空のパン屋のトップページを、Figmaでのデザインから実装・公開まで、1人で作った自主制作です。GitHubで公開していたこのサイトのコードがきっかけでスカウトを受けたと伺った案件があります。',
     url: 'https://sample-site-02.vercel.app/',
+    articleUrl: '/articles/sample-bakery',
     github: 'https://github.com/matuiti/sample-site-02',
     background:
       '架空の依頼内容を自分で設定し、Figmaでワイヤーフレームとデザインカンプを作ってから、コーディングと公開までを行いました（2024年7〜10月、約3ヶ月）。本格的なデザインに取り組んだのは、このサイトが初めてです。写真とロゴはデザイナーの提供で、制作中は知人数名からのフィードバックを改善に生かしました。制作に生成AIは使っていません。\n\n' +
