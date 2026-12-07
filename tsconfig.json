@@ -13,23 +13,21 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "ignoreDeprecations": "6.0",
     "plugins": [
       {
         "name": "next"
       }
     ],
-    "baseUrl": ".",
     "paths": {
-      "@/data/*": ["src/data/*"],
-      "@/types/*": ["src/types/*"],
-      "@/styles/*": ["src/styles/*"],
-      "@/components/*": ["src/components/*"],
-      "@/home/*": ["src/app/(home)/*"],
-      "@/gallery/*": ["src/app/gallery/*"],
-      "@/works/*": ["src/app/works/*"],
-      "@/skills/*": ["src/app/skills/*"],
-      "@/*": ["src/*"]
+      "@/data/*": ["./src/data/*"],
+      "@/types/*": ["./src/types/*"],
+      "@/styles/*": ["./src/styles/*"],
+      "@/components/*": ["./src/components/*"],
+      "@/home/*": ["./src/app/(home)/*"],
+      "@/gallery/*": ["./src/app/gallery/*"],
+      "@/works/*": ["./src/app/works/*"],
+      "@/skills/*": ["./src/app/skills/*"],
+      "@/*": ["./src/*"]
     }
   },
   "include": [

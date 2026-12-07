@@ -83,7 +83,7 @@ export default function WorkbenchPage() {
               key={name}
               name={name}
               width={widths[name]}
-              src={currentPart.path}
+              src={currentPart.url}
               refreshKey={refreshTrigger}
               bgColor={bgColors[previewBg]}
             />
