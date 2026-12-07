@@ -1,7 +1,7 @@
 import { PrivacyPolicyData } from '@/types/privacyPolicy';
 
 export const PRIVACY_POLICY_DATA: PrivacyPolicyData = {
-  lastUpdated: '2026.12.06', // 必要に応じて管理
+  lastUpdated: '2026.12.07', // 必要に応じて管理
   sections: [
     {
       id: 'purpose',
@@ -48,7 +48,7 @@ export const PRIVACY_POLICY_DATA: PrivacyPolicyData = {
       num: '05',
       title: '免責事項',
       content:
-        '本サイトからのリンクやバナーなどによって他のサイトに移動された場合、移動先サイトで提供される情報、サービス等について、本サイトおよび管理者は一切の責任を負いません。また、本サイトで紹介している制作実績（WORKS）の中には、守秘義務（NDA）に基づき情報を一部抽象化しているものがあります。',
+        '本サイトからのリンクやバナーなどによって他のサイトに移動された場合、移動先サイトで提供される情報、サービス等について、本サイトおよび管理者は一切の責任を負いません。また、本サイトで紹介している制作実績（WORKS）の中には、守秘義務やクライアントのご意向により、情報を一部抽象化しているものがあります。',
     },
     {
       id: 'changes',
