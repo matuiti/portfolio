@@ -41,6 +41,7 @@ export const ALL_WORKS: Work[] | [] = [
     summary:
       '個人で活動する作家の方の業務を支えるシステムを、提案から開発・運用まで1名で担当しています（2026年8月〜）。',
     url: 'https://handmade-dashboard-showcase.vercel.app/',
+    articleUrl: '/articles/handmade-business-system',
     github: 'https://github.com/matuiti/handmade-dashboard-showcase',
     client: 'イラストレーター・作家の「絵描きのスリッパ」さん',
     clientUrl: 'https://lit.link/suripa',
