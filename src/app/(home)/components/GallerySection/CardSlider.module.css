@@ -91,10 +91,14 @@
       height: calc(8 / 16 * 1rem);
       background: var(--color-dark-gray);
       border-radius: 50%;
+      transition: all 0.3s;
+
+      /* 表示中のカードのドット */
+      &.isActive {
+        width: calc(24 / 16 * 1rem);
+        background: var(--color-black);
+        border-radius: calc(4 / 16 * 1rem);
+      }
     }
   }
-}
-
-.article.isActive {
-  background: var(--color-black);
 }
