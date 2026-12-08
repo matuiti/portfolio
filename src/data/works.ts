@@ -102,6 +102,7 @@ export const ALL_WORKS: Work[] | [] = [
       '/assets/images/works/portfolio-site/7.png',
       '/assets/images/works/portfolio-site/8.png',
       '/assets/images/works/portfolio-site/9.png',
+      '/assets/images/works/portfolio-site/10.png',
     ],
     summary:
       'Next.jsとTypeScriptで作ったこのサイトです。企画、技術の選定、実装を担当し、公開後も改善を続けています。',

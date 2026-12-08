@@ -102,9 +102,12 @@ export const MainVisual = () => {
               <span className={`${mvItemClass}`}>技術者でありたい</span>
             </h1>
             <p className={`${mvItemClass} ${styles.subCopyText}`}>
-              デザインデータからの実装、既存サイトの改修、
+              {/* 狭い画面では句の切れ目で改行する */}
+              <span className='inline-block'>デザインデータからの実装、</span>
+              <span className='inline-block'>既存サイトの改修、</span>
               <br />
-              Next.jsでの小規模な開発をお受けしています。
+              <span className='inline-block'>Next.jsでの小規模な開発を</span>
+              <span className='inline-block'>お受けしています。</span>
             </p>
           </div>
           <div
