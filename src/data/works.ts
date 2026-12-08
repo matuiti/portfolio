@@ -102,14 +102,12 @@ export const ALL_WORKS: Work[] | [] = [
       '/assets/images/works/portfolio-site/7.png',
       '/assets/images/works/portfolio-site/8.png',
       '/assets/images/works/portfolio-site/9.png',
-      '/assets/images/works/portfolio-site/10.png',
     ],
     summary:
       'Next.jsとTypeScriptで作ったこのサイトです。企画、技術の選定、実装を担当し、公開後も改善を続けています。',
     url: 'https://matuba-code.com',
     github: 'https://github.com/matuiti/portfolio',
     background:
-      '※画像内のサイトロゴは更新前のものです。\n\n' +
       'デザイナーと2名で制作した、このサイトです。報酬の発生しない共同制作で、デザイナーがFigmaで作ったデザインをもとに、企画、技術の選び方と組み立て、実装、公開後の改善を担当しました。企画は、方針を定期的にデザイナーに伝えて意見をもらいながら進めています。\n\n' +
       '2026年1月から約2ヶ月で制作して3月に公開し、その後も改善を続けています（Galleryは7月に公開）。',
     features: [
