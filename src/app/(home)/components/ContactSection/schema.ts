@@ -14,7 +14,7 @@ export const contactSchema = z.object({
     .trim()
     .min(1, { error: 'メールアドレスを入力してください' })
     .pipe(z.email({ error: '正しいメールアドレスの形式で入力してください' })),
-  subject: z.string().min(1, '件名を選択してください'),
+  subject: z.string().min(1, '件名を入力してください'),
   message: z
     .string()
     .min(1, 'メッセージを入力してください')

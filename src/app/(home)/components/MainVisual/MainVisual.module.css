@@ -69,7 +69,8 @@
   color: var(--color-white);
   font-weight: 900;
   line-height: normal;
-  font-size: calc(28 / 16 * 1rem);
+  /* 320px幅でも「安心して任せられる」が1行に収まるように、狭い画面だけ小さくする */
+  font-size: min(calc(28 / 16 * 1rem), 8vw);
   letter-spacing: 0.05em;
 
   @media (width >= 33.75em /* mobile */) {
