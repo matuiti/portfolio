@@ -106,9 +106,13 @@ export async function sendContactAction(
       message: 'お問い合わせ頂き、ありがとうございます。',
     };
   } catch (error) {
+    // エラーの中身は訪問者に見せず、サーバーのログにだけ種類を残す
+    console.error('[contact] 送信処理で予期しないエラーが発生しました', {
+      name: error instanceof Error ? error.name : typeof error,
+    });
     return {
       status: 'error',
-      message: `システムエラーが発生しました。 error: ${error}`,
+      message: 'システムエラーが発生しました。お手数ですが、時間をおいて再度お試しください。',
     };
   }
 }
