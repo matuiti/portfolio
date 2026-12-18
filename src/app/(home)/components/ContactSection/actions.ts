@@ -17,7 +17,7 @@ const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY;
 
 /**
  * お問い合わせフォーム Server Action
- * 多層防御と型安全の徹底。
+ * 入力の検証（Zod）とBot対策（Cloudflare Turnstile）を通ったものだけを、Resendでメール送信する。
  */
 export async function sendContactAction(
   _prevState: ActionState,
