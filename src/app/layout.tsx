@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, Noto_Sans_JP } from 'next/font/google';
 import { PageLayout } from '@/components/layout/PageLayout';
+import { SiteAnalytics } from '@/components/analytics/SiteAnalytics';
 import { SITE_CONFIG } from '@/data/site';
 import '@/styles/globals.css';
 
@@ -41,6 +42,7 @@ export default function RootLayout({
     <html lang='ja' className={`${inter.variable} ${notoSansJp.variable}`}>
       <body>
         <PageLayout>{children}</PageLayout>
+        <SiteAnalytics />
       </body>
     </html>
   );
