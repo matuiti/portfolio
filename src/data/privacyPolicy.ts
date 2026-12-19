@@ -1,7 +1,7 @@
 import { PrivacyPolicyData } from '@/types/privacyPolicy';
 
 export const PRIVACY_POLICY_DATA: PrivacyPolicyData = {
-  lastUpdated: '2026.12.07', // 必要に応じて管理
+  lastUpdated: '2026.12.19', // 必要に応じて管理
   sections: [
     {
       id: 'purpose',
@@ -22,6 +22,7 @@ export const PRIVACY_POLICY_DATA: PrivacyPolicyData = {
       list: [
         'メール配信エンジン (Resend): お問い合わせ内容の確実な到達と管理のため、Resendのインフラを利用してメールを送信します。',
         'スパム対策 (Cloudflare Turnstile): 悪意のあるボットやスパムからサイトを保護するため、Cloudflare社のManaged検証システムを導入しています。この際、セキュリティ維持の目的でデバイス情報等のデータが収集される場合があります。',
+        'アクセス解析 (Vercel Web Analytics): サイトの閲覧状況を知るため、Vercel社のアクセス解析を利用しています。第三者のCookieは使わず、閲覧したページ、参照元、国・地域、端末やブラウザの種類などを、個人を特定しない形で集計します。URLに付いた識別子でページの閲覧を区別するため、ブラウザの一時的な保存領域(タブを閉じると消えるもの)を使うことがあります。',
       ],
     },
     {
